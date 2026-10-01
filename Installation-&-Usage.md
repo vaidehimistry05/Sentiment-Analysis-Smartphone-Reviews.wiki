@@ -13,6 +13,7 @@ Before running the project, make sure the following are installed:
 ## 📥 Clone the Repository
 
 Clone the repository using Git:
+https://github.com/vaidehimistry05/Sentiment-Analysis-Smartphone-Reviews/wiki
 
 ```bash
 git clone https://github.com/vaidehimistry05/Sentiment-Analysis-Smartphone-Reviews.git
