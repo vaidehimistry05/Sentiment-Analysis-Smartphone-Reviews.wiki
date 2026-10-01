@@ -58,11 +58,20 @@ GitHub is used for source-code management, project documentation, and version co
 
 ## 📌 Dataset Source
 
-The dataset used in this project should be referenced here with its original source.
+## 📊 Dataset
 
-**Dataset:** Smartphone Reviews
+The dataset used in this project was **synthetically generated for academic and educational purposes**.
 
-**Source:** _Add the original dataset source/link here._
+It was created to provide smartphone review data suitable for demonstrating:
+
+- Data Analysis
+- Text Preprocessing
+- Natural Language Processing
+- Sentiment Analysis
+- Data Visualization
+
+The dataset does not represent an official commercial dataset or directly collected customer reviews.
+
 
 ---
 
